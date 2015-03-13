@@ -8,7 +8,7 @@ will be done in the [bcomp-android](https://github.com/EuV/bcomp/tree/master/bco
 
 ### What is the the Basic Computer emulator?
 
-This is a program that helps students to learn computer basics; how computer works inside. There are some important features shown in this programm (such as registers, buses, memory etc), but lots of specific platform-dependent details are hidden in learn purposes.
+This is a program that helps students to learn computer basics; how computer works inside. There are some important features shown in this programm (such as [registers](http://en.wikipedia.org/wiki/Hardware_register), [buses](http://en.wikipedia.org/wiki/Bus_(computing)), [memory](http://en.wikipedia.org/wiki/Semiconductor_memory) etc), but lots of specific platform-dependent details are hidden in learn purposes.
 
 ### What is the Android port of the Basic Computer emulator for?
 
