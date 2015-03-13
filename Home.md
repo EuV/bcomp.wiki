@@ -15,7 +15,7 @@ Minimum supported version of Android operation system is 2.2 (Froyo); minimum su
 Target version of Android is 5.0 (Lollipop). Support for the old versions occurs via [AppCompat](https://developer.android.com/tools/support-library/features.html) library.
 
 For more information about the project and its status visit the following pages:
-- Goals of the project
-- Development info
-- Install and run
-- Technical documentation
+- [Goals of the project](https://github.com/EuV/bcomp/wiki/Goals)
+- [Development info](https://github.com/EuV/bcomp/wiki/Development)
+- [Install and run](https://github.com/EuV/bcomp/wiki/Install-and-run)
+- [Technical documentation](https://github.com/EuV/bcomp/wiki/Technical-documentation)
