@@ -24,6 +24,6 @@ Target version of Android is 5.0 (Lollipop). Support for the old versions occurs
 
 For more information about the project and its status visit the following pages:
 - [Goals of the project](https://github.com/EuV/bcomp/wiki/Goals)
-- [Development info](https://github.com/EuV/bcomp/wiki/Development)
+- [Personalities](https://github.com/EuV/bcomp/wiki/Personalities)
 - [Install and run](https://github.com/EuV/bcomp/wiki/Install-and-run)
 - [Technical documentation](https://github.com/EuV/bcomp/wiki/Technical-documentation)
